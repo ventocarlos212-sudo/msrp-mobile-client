@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.idb
+
+# Fail sensitif
+*.jks
+*.keystore
+app/google-services.json
+key.properties
+
+# Fail sementara dan peribadi
+logcat/
+.idea/
+.gradle/
+**/build/
+local.properties
+*.log
+*.apk
