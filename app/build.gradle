@@ -6,6 +6,7 @@ plugins {
 android {
     namespace "ro.alynsampmobile.launcher"
     compileSdk 35
+    ndkVersion "25.1.8937393"
 
     defaultConfig {
         applicationId "ro.alynsampmobile.launcher"
@@ -16,7 +17,6 @@ android {
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
-        ndkVersion "25.1.8937393"
 
         ndk {
             abiFilters.add("armeabi-v7a")
