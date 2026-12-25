@@ -112,7 +112,7 @@ app\src\main\java\ro\alynsampmobile\launcher\ui\fragment\InformationPageFragment
 Cari konfigurasi berikut:
 
 ```java
-private static final String DEFAULT_HOST = "192.168.42.41";
+private static final String DEFAULT_HOST = "51.79.255.61:7015";
 private static final int DEFAULT_PORT = 7777;
 ```
 
@@ -121,8 +121,8 @@ Ubah sesuai IP dan port server yang digunakan.
 Contoh:
 
 ```java
-private static final String DEFAULT_HOST = "IP_SERVER_KAMU";
-private static final int DEFAULT_PORT = 7777;
+private static final String DEFAULT_HOST = "51.79.255.61";
+private static final int DEFAULT_PORT = 7015;
 ```
 
 ## Persyaratan Game
