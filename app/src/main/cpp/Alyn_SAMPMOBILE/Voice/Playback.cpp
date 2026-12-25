@@ -1,7 +1,7 @@
 #include "../Deps/Bass/bass.h"
 #include <opus.h>
 
-#include "../game/Common.h"
+#include "../Game/Common.h"
 #include "../game/Game.h"
 
 #include "Playback.h"
