@@ -1,6 +1,6 @@
 #include "../UI.h"
 #include "../../Game/Game.h"
-#include "../../net/NetGame.h"
+#include "../../Net/NetGame.h"
 
 extern NetGame* pNetGame;
 
