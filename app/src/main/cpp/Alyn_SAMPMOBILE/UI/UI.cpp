@@ -1,5 +1,5 @@
 #include "../Client.h"
-#include "../game/Game.h"
+#include "../Game/Game.h"
 #include "../net/NetGame.h"
 #include "UI.h"
 #include "../net/PlayerBubblePool.h"
