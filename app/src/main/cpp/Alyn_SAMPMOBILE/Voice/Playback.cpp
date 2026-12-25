@@ -2,7 +2,7 @@
 #include <opus.h>
 
 #include "../Game/Common.h"
-#include "../game/Game.h"
+#include "../Game/Game.h"
 
 #include "Playback.h"
 
